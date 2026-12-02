@@ -3,10 +3,12 @@
 Sitio académico de viandas y platos caseros. Incluye ocho platos, reseñas de ejemplo, formulario de contacto, una sección que consume una API REST y carrito persistente.
 
 ## Archivos
+
 - `index.html`: estructura semántica, navegación, menú, reseñas, contacto y SEO básico.
-- `css/styles.css`: diseño responsive con Flexbox y CSS Grid. Usa Bootstrap 5 desde CDN.
-- `js/script.js`: renderizado del menú, Fetch API, DOM, carrito y `localStorage`, validación del formulario.
-- `img/`: carpeta reservada para imágenes locales si luego querés descargarlas.
+- `styles.css`: diseño visual responsive con Flexbox, CSS Grid y Media Queries.
+- `script.js`: funcionalidades JavaScript, manipulación del DOM, carrito, LocalStorage y consumo de API REST mediante Fetch.
+- `css/` e `img/`: carpetas de recursos y archivos del desarrollo del proyecto.
+- `FUENTES-FOTOS.md`: documentación de fuentes utilizadas para las imágenes.
 
 ## Cómo abrir
 1. Descargá y extraé el ZIP.
