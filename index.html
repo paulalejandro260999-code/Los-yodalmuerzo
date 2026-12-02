@@ -3,130 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Los Yodalmuerzos</title>
+  <meta name="description" content="Los Yodalmuerzos: platos caseros y viandas para acompañarte durante la semana. Conocé nuestro menú y armá tu pedido.">
+  <meta name="theme-color" content="#101326">
+  <title>Los Yodalmuerzos | Viandas y platos caseros</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <p class="marca">Los Yodalmuerzos <span aria-hidden="true">🍴</span></p>
-    <p>¡Que el sabor te acompañe!</p>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Los Yodalmuerzos, ir al inicio"><span class="brand-icon" aria-hidden="true">♨</span><span>Los <b>Yoda</b>lmuerzos</span></a>
+      <p class="tagline">¡Que el sabor te acompañe!</p>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li><li><a href="#menu">Menú</a></li><li><a href="#resenas">Reseñas</a></li><li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="cart-toggle" id="cart-toggle" type="button" aria-label="Abrir carrito">🛒 <span>Carrito</span><b id="cart-count" aria-live="polite">0</b></button>
+    </div>
   </header>
-  <div class="estructura">
-    <nav aria-label="Navegación principal">
-      <p>Conocé nuestra cocina</p>
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#menu">Productos · Menú</a></li>
-        <li><a href="#resenas">Reseñas</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-    <main>
-      <section id="productos" aria-label="Productos y presentación">
-      <div id="inicio" class="presentacion">
-        <div>
-          <p class="etiqueta">CASERO · RICO · PRÁCTICO</p>
-          <h1>Si hambre tienes, Comer tu debes</h1>
-          <p>Platos caseros y viandas para acompañarte durante la semana. Elegí tu favorito y conocé nuestras propuestas.</p>
-          <a class="boton" href="#menu">Ver el menú</a>
-        </div>
-        <img src="img/portada.jpg" alt="Almuerzo real con pastas y ensalada fresca" width="360" height="300">
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <p class="eyebrow">CASERO · RICO · PRÁCTICO</p>
+        <h1 id="hero-title">Si hambre tienes,<br><em>comer tú debes.</em></h1>
+        <p>Platos caseros y viandas para acompañarte durante la semana. Elegí tu favorito y disfrutá.</p>
+        <a class="btn-primary-custom" href="#menu">🍴 Ver el menú <span aria-hidden="true">→</span></a>
       </div>
-      <div id="menu" class="menu">
-        <p class="etiqueta">HECHO CON GANAS</p>
-        <h2>Menú semanal</h2>
-        <p>Pasá el cursor sobre cada foto para descubrir sus ingredientes.</p>
-        <div class="platos">
-          <article>
-            <figure class="foto-plato" tabindex="0" aria-label="Ingredientes de Pollo con arroz" aria-describedby="ingredientes-pollo">
-              <img src="img/pollo.jpg" alt="Fotografía de pollo con arroz" width="600" height="400" loading="lazy">
-              <figcaption id="ingredientes-pollo">Pollo, arroz, arvejas y morrón. Un clásico casero para recargar energías.</figcaption>
-            </figure>
-            <div class="contenido-plato">
-              <span class="tipo-plato">CASERO</span>
-              <h3>Pollo con arroz</h3><p class="precio">$7500</p>
-            </div>
-          </article>
-          <article>
-            <figure class="foto-plato" tabindex="0" aria-label="Ingredientes de Ensalada completa" aria-describedby="ingredientes-ensalada">
-              <img src="img/ensalada.jpg" alt="Fotografía de ensalada completa" width="600" height="400" loading="lazy">
-              <figcaption id="ingredientes-ensalada">Hojas verdes, zanahoria, verduras y garbanzos. Fresca, colorida y liviana.</figcaption>
-            </figure>
-            <div class="contenido-plato">
-              <span class="veggie">VEGGIE</span>
-              <h3>Ensalada completa</h3><p class="precio">$8500</p>
-            </div>
-          </article>
-          <article>
-            <figure class="foto-plato" tabindex="0" aria-label="Ingredientes de Pastas con salsa" aria-describedby="ingredientes-pastas">
-              <img src="img/pastas.jpg" alt="Fotografía de pastas con salsa" width="600" height="400" loading="lazy">
-              <figcaption id="ingredientes-pastas">Spaghetti, salsa de tomate y perejil. Sabor casero en cada bocado.</figcaption>
-            </figure>
-            <div class="contenido-plato">
-              <span class="tipo-plato">CASERO</span>
-              <h3>Pastas con salsa</h3><p class="precio">$9700</p>
-            </div>
-          </article>
-          <article>
-            <figure class="foto-plato" tabindex="0" aria-label="Ingredientes de Burritos veggie" aria-describedby="ingredientes-burritos">
-              <img src="img/burritos.jpg" alt="Fotografía de burritos veggie" width="600" height="400" loading="lazy">
-              <figcaption id="ingredientes-burritos">Tortilla de trigo, arroz, porotos, maíz, tomate y morrón. Todo el sabor en un burrito.</figcaption>
-            </figure>
-            <div class="contenido-plato">
-              <span class="veggie">VEGGIE</span>
-              <h3>Burritos veggie</h3><p class="precio">$8200</p>
-            </div>
-          </article>
-          <article>
-            <figure class="foto-plato" tabindex="0" aria-label="Ingredientes de Ensalada con nueces" aria-describedby="ingredientes-nueces">
-              <img src="img/nueces.jpg" alt="Fotografía de ensalada con nueces" width="600" height="400" loading="lazy">
-              <figcaption id="ingredientes-nueces">Rúcula, tomates cherry, nueces y aderezo de oliva y limón. Frescura con un toque crocante.</figcaption>
-            </figure>
-            <div class="contenido-plato">
-              <span class="veggie">VEGGIE</span>
-              <h3>Ensalada con nueces</h3><p class="precio">$7800</p>
-            </div>
-          </article>
-        </div>
-        <div class="tabla-contenedor">
-          <table>
-            <caption>Organizá tus almuerzos</caption>
-            <thead><tr><th scope="col">Plan</th><th scope="col">Incluye</th><th scope="col">Precio de ejemplo</th></tr></thead>
-            <tbody><tr><th scope="row">Individual</th><td>1 almuerzo</td><td>Desde $7500</td></tr><tr><th scope="row">Semanal</th><td>5 viandas</td><td>$40000</td></tr></tbody>
-          </table>
+      <div class="hero-photo" role="img" aria-label="Plato de pollo grillado con arroz y vegetales"></div>
+    </section>
+
+    <section class="menu-section container section-space" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading"><div><p class="eyebrow">HECHO CON GANAS</p><h2 id="menu-title">Menú <span>semanal</span></h2><p>Elegí tus platos favoritos y sumalos al carrito.</p></div><div class="heading-mark" aria-hidden="true">✦</div></div>
+      <div class="product-grid" id="product-list" aria-live="polite">
+        <article class="product-card"><div class="product-photo skeleton"></div><div class="product-info"><h3>Cargando menú…</h3></div></article>
+      </div>
+    </section>
+
+    <section class="api-section section-space" aria-labelledby="api-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">DESCUBRÍ NUEVAS IDEAS</p><h2 id="api-title">Inspiración <span>del día</span></h2><p>Recetas sugeridas que llegan desde una API REST.</p></div></div>
+        <div id="api-products" class="api-grid" aria-live="polite"><p class="muted">Consultando recetas…</p></div>
+        <p class="api-note" id="api-status">Los datos de esta sección se cargan dinámicamente con Fetch API.</p>
+      </div>
+    </section>
+
+    <section class="cart-section container section-space" id="carrito" aria-labelledby="cart-title">
+      <div class="cart-panel">
+        <div class="cart-head"><div><p class="eyebrow">TU PEDIDO</p><h2 id="cart-title">Mi <span>carrito</span></h2></div><span class="cart-count-label"><span id="cart-count-secondary">0</span> productos</span></div>
+        <div id="cart-items" class="cart-items"><p class="empty-cart">Todavía no agregaste productos. ¡Elegí algo rico del menú!</p></div>
+        <div class="cart-footer"><div><span>Total</span><strong id="cart-total">$0</strong></div><button id="checkout-button" class="btn-primary-custom" type="button">Finalizar consulta <span aria-hidden="true">→</span></button></div>
+        <p class="cart-disclaimer">La compra es de demostración: el sitio no procesa pagos ni confirma entregas.</p>
+      </div>
+    </section>
+
+    <section class="reviews-section section-space" id="resenas" aria-labelledby="reviews-title">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow">LA COMUNIDAD YODA</p><h2 id="reviews-title">Nuestros clientes <span>opinan</span></h2><p>Reseñas ficticias de ejemplo para la presentación académica.</p></div></div>
+        <div class="reviews-grid">
+          <article class="review-card"><div class="review-avatar avatar-one" aria-hidden="true">LM</div><div><h3>Luis Montero</h3><p class="stars" aria-label="5 de 5 estrellas">★★★★★</p><blockquote>“Muy buenos los almuerzos, se nota que son caseros. El pollo con arroz está buenísimo y las porciones son abundantes. ¡Seguiré pidiendo!”</blockquote></div><span class="quote-mark" aria-hidden="true">”</span></article>
+          <article class="review-card"><div class="review-avatar avatar-two" aria-hidden="true">TL</div><div><h3>Tomas Landaeta</h3><p class="stars" aria-label="3 de 5 estrellas">★★★☆☆</p><blockquote>“La comida tiene buen sabor y está bien presentada. Como sugerencia, mejoraría la variedad de acompañamientos y sumaría opciones de bebidas.”</blockquote></div><span class="quote-mark" aria-hidden="true">”</span></article>
+          <article class="review-card"><div class="review-avatar avatar-three" aria-hidden="true">NF</div><div><h3>Nahuel Ferreyra</h3><p class="stars" aria-label="4 de 5 estrellas">★★★★☆</p><blockquote>“Muy buena experiencia, especialmente con las pastas. Me gustaría que incorporaran más salsas y promociones para pedidos semanales.”</blockquote></div><span class="quote-mark" aria-hidden="true">”</span></article>
         </div>
       </div>
-      </section>
-      <section id="resenas">
-        <p class="etiqueta">LA COMUNIDAD YODA</p>
-        <h2>Reseñas</h2>
-        <p>Opiniones ficticias de ejemplo para mostrar el diseño de esta sección.</p>
-        <div class="resenas-grid">
-          <article class="resena"><p aria-label="5 de 5 estrellas">★★★★★</p><h3>sabrina rodriguez· </h3><blockquote>El pollo con arroz me resolvió el almuerzo. ¡Bien casero!</blockquote></article>
-          <article class="resena"><p aria-label="5 de 5 estrellas">★★★★★</p><h3>Laura arguello· </h3><blockquote>Los burritos veggie tienen mucho sabor. Volvería a elegirlos.</blockquote></article>
-          <article class="resena"><p aria-label="4 de 5 estrellas">★★★★☆</p><h3>soraya rodriguez· </h3><blockquote>La ensalada con nueces es fresca y crocante. Una buena opción.</blockquote></article>
-          <article class="resena"><p aria-label="4 de 5 estrellas">★★★★☆</p><h3>wendy quintero · </h3><blockquote>La pasta con salsa tiene mucho sabor, la volveria a pedir!!</blockquote></article>
-        </div>
-      </section>
-      <section id="contacto">
-        <p class="etiqueta">CHARLEMOS</p>
-        <h2>Consultanos por tus viandas</h2>
-        <div class="contacto-grid">
-          <div><h3>¿Cómo sería el pedido?</h3><ol><li>Elegí tus platos.</li><li>Consultá disponibilidad.</li><li>Coordiná retiro o entrega.</li></ol><p>Lunes a viernes · 11:00 a 15:00</p><p>Zona de entrega: a definir.</p></div>
-          <!-- Formspree recibe la consulta mediante POST. -->
-          <form action="https://formspree.io/f/xbgddgnb" method="POST">
-            <label for="nombre">Nombre</label><input id="nombre" name="name" autocomplete="name" type="text" placeholder="Tu nombre" required>
-            <label for="email">Correo electrónico</label><input id="email" name="email" autocomplete="email" type="email" placeholder="nombre@ejemplo.com" required>
-            <label for="consulta">Mensaje</label><textarea id="consulta" name="message" rows="4" placeholder="¿Qué te gustaría pedir?" required></textarea>
-            <button type="submit">Enviar consulta</button>
-          </form>
-        </div>
-      </section>
-    </main>
-  </div>
-  <footer><p>Los Yodalmuerzos</p><a href="#inicio">Volver al inicio ↑</a></footer>
+    </section>
+
+    <section class="contact-section container section-space" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-copy"><p class="eyebrow">CHARLEMOS</p><h2 id="contact-title">¿Se te antojó <span>algo rico?</span></h2><p>Mandanos tu consulta y coordinamos los detalles de tu pedido.</p><ul><li>Elegí tus platos.</li><li>Consultá disponibilidad.</li><li>Coordiná retiro o entrega.</li></ul><p class="muted">Lunes a viernes · 11:00 a 15:00</p></div>
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/xbgddgnb" method="POST">
+        <label for="nombre">Nombre</label><input id="nombre" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required minlength="2">
+        <label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@ejemplo.com" required>
+        <label for="consulta">Mensaje</label><textarea id="consulta" name="message" rows="4" placeholder="¿Qué te gustaría pedir?" required minlength="5"></textarea>
+        <button class="btn-primary-custom" type="submit">Enviar consulta <span aria-hidden="true">→</span></button><p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">♨</span><span>Los <b>Yoda</b>lmuerzos</span></a><p>Comida real, hecha con ganas.</p><a href="#contacto">Contacto</a><a href="#inicio">Volver arriba ↑</a></div><div class="footer-bottom">© 2026 Los Yodalmuerzos · Proyecto académico de Front-End.</div></footer>
+  <div class="toast-message" id="toast-message" role="status" aria-live="polite"></div>
 </body>
 </html>
