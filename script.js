@@ -8,7 +8,7 @@ const products = [
   {id:'burritos-veggie',name:'Burritos veggie',description:'Tortilla, porotos, arroz y vegetales.',price:8200,category:'VEGGIE',image:'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85'},
   {id:'ensalada-nueces',name:'Ensalada con nueces',description:'Rúcula, tomates, nueces y oliva.',price:7800,category:'VEGGIE',image:'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=900&q=85'},
   {id:'bowl-pollo',name:'Bowl de pollo',description:'Pollo grillado, arroz integral y palta.',price:9000,category:'NUEVO',image:'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85'},
-  {id:'wrap-carne',name:'Wrap de carne',description:'Carne, vegetales frescos y salsa especial.',price:8800,category:'NUEVO',image:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85'},
+  {id:'wrap-carne',name:'Hamburguesa sencilla',description:'Carne, vegetales frescos y salsa especial.',price:8800,category:'NUEVO',image:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85'},
   {id:'ensalada-mediterranea',name:'Ensalada mediterránea',description:'Tomate, mozzarella, pasta y albahaca.',price:8700,category:'NUEVO',image:'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85'}
 ];
 
