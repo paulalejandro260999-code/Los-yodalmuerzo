@@ -2,13 +2,13 @@
 
 // Catálogo propio: ocho platos de ejemplo para el proyecto.
 const products = [
-  {id:'pollo-arroz',name:'Pollo con arroz',description:'Pollo grillado, arroz y verduras frescas.',price:7500,category:'CASERO',image:'https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85'},
+  {id:'pollo-arroz',name:'Pollo con vegetales',description:'Pollo grillado y verduras frescas.',price:7500,category:'CASERO',image:'https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85'},
   {id:'ensalada-completa',name:'Ensalada completa',description:'Mix de verdes, vegetales y garbanzos.',price:8500,category:'VEGGIE',image:'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85'},
-  {id:'pastas-salsa',name:'Pastas con salsa',description:'Pasta con salsa de tomate casera.',price:9700,category:'CASERO',image:'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85'},
-  {id:'burritos-veggie',name:'Burritos veggie',description:'Tortilla, porotos, arroz y vegetales.',price:8200,category:'VEGGIE',image:'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85'},
+  {id:'pastas-salsa',name:'Pastas con salsa',description:'Pasta con salsa pesto.',price:9700,category:'CASERO',image:'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85'},
+  {id:'burritos-veggie',name:'pizza especial',description:'harina, salsa, queso, ananá y vegetales.',price:8200,category:'VEGGIE',image:'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85'},
   {id:'ensalada-nueces',name:'Ensalada con nueces',description:'Rúcula, tomates, nueces y oliva.',price:7800,category:'VEGGIE',image:'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=900&q=85'},
   {id:'bowl-pollo',name:'Bowl de pollo',description:'Pollo grillado, arroz integral y palta.',price:9000,category:'NUEVO',image:'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85'},
-  {id:'wrap-carne',name:'Hamburguesa sencilla',description:'Carne, vegetales frescos y salsa especial.',price:8800,category:'NUEVO',image:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85'},
+  {id:'wrap-carne',name:'Hamburguesa sencilla',description:'Carne, lechuga, tomate, pepinillo, cebolla y salsa ranch.',price:8800,category:'NUEVO',image:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85'},
   {id:'ensalada-mediterranea',name:'Ensalada mediterránea',description:'Tomate, mozzarella, pasta y albahaca.',price:8700,category:'NUEVO',image:'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85'}
 ];
 
